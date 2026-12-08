@@ -155,3 +155,5 @@ l'intégration P1 Monitor :
   (Apache-2.0), pour la signification des profils et des valeurs.
 - La garde des index d'énergie vient de l'intégration Gladys P1 Monitor
   ([LM1LC3N7/gladys-p1-monitor](https://github.com/LM1LC3N7/gladys-p1-monitor)).
+
+homee et son logo sont des marques de homee GmbH. Cette intégration est non officielle, sans lien avec homee GmbH ni approuvée par homee GmbH.

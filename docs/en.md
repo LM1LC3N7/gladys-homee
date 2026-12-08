@@ -148,3 +148,5 @@ integration does:
   (Apache-2.0), for the meaning of the profiles and values.
 - The energy index guard comes from the Gladys P1 Monitor integration
   ([LM1LC3N7/gladys-p1-monitor](https://github.com/LM1LC3N7/gladys-p1-monitor)).
+
+homee and its logo are trademarks of homee GmbH. This integration is unofficial and is not affiliated with, endorsed or sponsored by homee GmbH.

@@ -58,3 +58,5 @@ SOFTWARE.
   that an attribute state from 5 on is unavailable.
 - Licence: Apache License 2.0, the licence of this integration (full text in
   `LICENSE`).
+
+homee and its logo are trademarks of homee GmbH. This integration is unofficial and is not affiliated with, endorsed or sponsored by homee GmbH.

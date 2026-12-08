@@ -67,6 +67,8 @@ up to date at the end of every milestone.
 
 ## Decisions
 
+- 2026-12-08 — Logo: permitted; header logo of https://homee.de/ (https://homee.de/cdn/shop/files/claim__original_ghomee_claim.png, 1200x387, copied as is to assets/logo.png); no terms, brand or press page found (store T&C and imprint only, nothing on logos); holder read in the imprint and the header: homee GmbH.
+
 - **Reference reused: pyHomee 1.4.6** (MIT, Taraman17, the library of the
   Home Assistant integration, tag `v1.4.6`, commit `fee93dd`, 2026-10-02),
   cloned read only in `_ref/pyHomee`, its LICENSE checked (MIT). The homee
